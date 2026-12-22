@@ -14,6 +14,6 @@ public class MainActivity extends AppCompatActivity {
     s.setDomStorageEnabled(true);
     s.setMediaPlaybackRequiresUserGesture(false);
     w.setWebViewClient(new WebViewClient());
-    w.loadUrl("https://APNA-SERVICE.onrender.com");
+    w.loadUrl("https://euri-x-player.onrender.com");
   }
 }
