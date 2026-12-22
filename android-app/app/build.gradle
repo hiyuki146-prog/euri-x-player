@@ -1,0 +1,14 @@
+plugins { id "com.android.application" }
+android {
+  namespace "com.ruhan.eurix"
+  compileSdk 34
+  defaultConfig {
+    applicationId "com.ruhan.eurix"
+    minSdk 24
+    targetSdk 34
+    versionCode 1
+    versionName "3.3"
+  }
+  buildTypes { debug { signingConfig signingConfigs.debug } }
+}
+dependencies { implementation "androidx.appcompat:appcompat:1.7.0" }

@@ -1,0 +1,2 @@
+rootProject.name = "EuriXPlayer"
+include ":app"
