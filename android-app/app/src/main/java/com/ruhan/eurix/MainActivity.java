@@ -14,6 +14,6 @@ public class MainActivity extends AppCompatActivity {
     s.setDomStorageEnabled(true);
     s.setMediaPlaybackRequiresUserGesture(false);
     w.setWebViewClient(new WebViewClient());
-    w.loadUrl("https://YOUR_RENDER_URL.onrender.com");
+    w.loadUrl("https://YOUR-ACTUAL-RENDER-URL.onrender.com");
   }
 }
